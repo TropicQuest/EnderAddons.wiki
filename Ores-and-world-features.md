@@ -1,0 +1,1 @@
+will have info about the ore in v1 and the biome in v2
