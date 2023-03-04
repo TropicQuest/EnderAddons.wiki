@@ -1,5 +1,3 @@
 # Welcome to the EnderAddons wiki!
 
-Here is where all the recipes, and information about how to use the mod will be, when I do that. Everything here is a placeholder.
-
-
+Here is where all the information about the mod can be found, such as recipes and where to find certain things.
